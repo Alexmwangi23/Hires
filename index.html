@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>speedial Car Hire - Navigation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        .nav-container {
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .main-nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0;
+        }
+
+        .main-nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            padding: 0;
+            margin: 0;
+        }
+
+        .main-nav > ul > li {
+            position: relative;
+        }
+
+        .main-nav > ul > li > a {
+            display: block;
+            padding: 20px 17px;
+            color: #656565;
+            text-decoration: none;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: color 0.3s ease;
+        }
+
+        .main-nav > ul > li > a:hover {
+            color: #65ddd0;
+        }
+
+        /* Dropdown styles */
+        .main-nav ul li {
+            position: relative;
+        }
+
+        .sub-menu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background-color: #f5f5f5;
+            min-width: 200px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            z-index: 1000;
+        }
+
+        .main-nav ul li:hover > .sub-menu {
+            display: block;
+        }
+
+        .sub-menu li {
+            display: block;
+        }
+
+        .sub-menu li a {
+            display: block;
+            padding: 12px 20px;
+            color: #999;
+            text-decoration: none;
+            font-size: 13px;
+            border-bottom: 1px solid #eeeeee;
+            transition: background-color 0.3s ease;
+        }
+
+        .sub-menu li a:hover {
+            background-color: #fff;
+            color: #65ddd0;
+        }
+
+        /* Mobile responsive */
+        @media (max-width: 768px) {
+            .main-nav > ul {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .main-nav > ul > li {
+                width: 100%;
+                text-align: center;
+            }
+
+            .sub-menu {
+                position: static;
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav-container">
+        <div class="main-nav">
+            <ul>
+                <li>
+                    <a href="https://www.speedialcarhireservices.com/">Home</a>
+                </li>
+                <li>
+                    <a href="#">Our Fleet</a>
+                    <ul class="sub-menu">
+                        <li><a href="https://www.speedialcarhireservices.com/hire-saloon-cars/">Saloon cars</a></li>
+                        <li><a href="https://www.speedialcarhireservices.com/hire-suv-nairobi/">Hire SUVs</a></li>
+                        <li><a href="https://www.speedialcarhireservices.com/hire-4x4-toyota-prado/">Hire 4×4 Toyota Prado</a></li>
+                        <li><a href="https://www.speedialcarhireservices.com/hire-7-seater-vans-and-mini-buses/">Hire Vans / Mini-buses</a></li>
+                        <li><a href="https://www.speedialcarhireservices.com/hire-shuttle-buses/">Hire Shuttle Buses</a></li>
+                        <li><a href="https://www.speedialcarhireservices.com/hire-double-cab-pick-up/">Hire double cab pick-up</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">Services</a>
+                    <ul class="sub-menu">
+                        <li><a href="https://www.speedialcarhireservices.com/long-term-car-hire/">Long Term car hire</a></li>
+                        <li><a href="https://www.speedialcarhireservices.com/chauffeur-driven-services/">Chauffeur-Driven Service</a></li>
+                        <li><a href="https://www.speedialcarhireservices.com/airport-transfers-airport-fast-tracking/">Airport Transfers & Airport fast-tracking</a></li>
+                        <li><a href="https://www.speedialcarhireservices.com/wedding-car-hire-services/">Wedding Services</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="https://www.speedialcarhireservices.com/terms-and-conditions/">Terms and Conditions</a>
+                </li>
+                <li>
+                    <a href="https://www.speedialcarhireservices.com/about/">About Us</a>
+                    <ul class="sub-menu">
+                        <li><a href="https://www.speedialcarhireservices.com/category/blog/">Blog</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="https://www.speedialcarhireservices.com/car-rental-faqs/">FAQs</a>
+                </li>
+                <li>
+                    <a href="https://www.speedialcarhireservices.com/contact/">Contact Us</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+</body>
+</html>
